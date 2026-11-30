@@ -2,12 +2,12 @@
 
 Cleaner shows what fills your Mac's disk and helps you remove it safely, with an AI that runs entirely on your Mac.
 
-- Website: https://dineybomfim.github.io/cleaner-app/
 - Mac App Store: https://apps.apple.com/app/id6840952618
-- Direct download: [Cleaner.dmg](download/Cleaner.dmg) (Developer ID signed, notarized by Apple)
-- Support: https://dineybomfim.github.io/cleaner-app/support/
-- Privacy Policy: https://dineybomfim.github.io/cleaner-app/privacy/
-- Issues: https://github.com/dineybomfim/cleaner-app/issues
+- Direct download: [Cleaner.dmg](download/Cleaner.dmg) (Apple notarized)
+- Website: https://dineybomfim.github.io/cleaner-site/
+- Support: https://dineybomfim.github.io/cleaner-site/support/
+- Privacy Policy: https://dineybomfim.github.io/cleaner-site/privacy/
+- Issues: https://github.com/dineybomfim/cleaner-site/issues
 
 ![Cleaner](assets/screenshots/01-dashboard.jpg)
 
@@ -33,11 +33,11 @@ Open `Cleaner.dmg` and drag Cleaner to Applications.
 
 ## Publish
 
-1. Push this folder to `github.com/dineybomfim/cleaner-app`, a public repository.
+1. Push this folder to `github.com/dineybomfim/cleaner-site`, a public repository.
 2. In the repository, open Settings > Pages, set Source to Deploy from a branch, and pick `main` and `/ (root)`.
-3. The site goes live at `https://dineybomfim.github.io/cleaner-app/`.
+3. The site goes live at `https://dineybomfim.github.io/cleaner-site/`.
 
-If the repository has another name, replace `cleaner-app` in this README, in `404.html`, and in the issue links in `support/index.html` and `privacy/index.html`.
+If the repository has another name, replace `cleaner-site` in this README, in `404.html`, and in the issue links in `support/index.html` and `privacy/index.html`.
 
 ## License
 
