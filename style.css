@@ -454,6 +454,37 @@ section {
   --tint-glow: rgba(108, 123, 255, 0.4);
 }
 
+.feature-largest {
+  --tint-from: #ffd60a;
+  --tint-to: #ff9f0a;
+  --tint-glow: rgba(255, 200, 10, 0.36);
+}
+
+.feature-recent {
+  --tint-from: #3ee6d0;
+  --tint-to: #0e9fb8;
+  --tint-glow: rgba(62, 230, 208, 0.34);
+}
+
+.feature-filters {
+  --tint-from: #f472d0;
+  --tint-to: #b35cff;
+  --tint-glow: rgba(244, 114, 208, 0.36);
+}
+
+.feature-new {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--tint-from), var(--tint-to));
+  color: #0b0d12;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  vertical-align: 3px;
+}
+
 .feature h3 {
   position: relative;
   margin: 0 0 8px;
